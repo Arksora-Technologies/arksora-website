@@ -96,7 +96,7 @@
   .note { text-align: center; color: var(--ink3); font-size: 14px; margin-top: 18px; }
 
   /* Who it's for */
-  .who { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px; }
+  .who { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 40px; }
   .card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 28px 26px; }
   .card h3 { font-size: 1.25rem; line-height: 1.2; margin-bottom: 10px; }
   .card p { color: var(--ink2); font-size: 15.5px; }
@@ -108,6 +108,13 @@
   .split { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
   .split .card.ours { background: var(--tint); border-color: transparent; }
   .split h3 { font-size: 1.3rem; }
+
+  /* Coming next */
+  .next { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 40px; }
+  .next .card { display: flex; flex-direction: column; gap: 10px; }
+  .next .card h3 { margin-bottom: 0; }
+  .soon { align-self: flex-start; background: var(--tint); color: var(--deep); font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+  .never { margin-top: 22px; font-weight: 600; color: var(--ink); }
 
   /* Help */
   .help { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 44px 40px; }
@@ -267,6 +274,10 @@
           <h3 class="disp">Parts and moulding suppliers</h3>
           <ul class="ticks"><li>Your customer's part number on every quote</li><li>Monthly delivery schedules</li><li>PDIR or test certificate with each truck</li></ul>
         </div>
+        <div class="card reveal">
+          <h3 class="disp">Agricultural and farm machinery makers</h3>
+          <ul class="ticks"><li>Each machine, section by section, with photos</li><li>A serial number for every machine dispatched</li><li>Warranty and service visits after the sale</li></ul>
+        </div>
       </div>
     </div>
   </section>
@@ -288,6 +299,40 @@
           <ul class="ticks"><li>Invoices and accounts</li><li>GST returns</li><li>Stock valuation</li></ul>
         </div>
       </div>
+      <p class="never reveal">We will never do accounting, invoicing or GST returns.</p>
+    </div>
+  </section>
+
+  <section class="block" id="next" style="padding-top:0">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">Coming next</p>
+        <h2 class="disp">In development, for firms that asked for it</h2>
+        <p class="intro">Being built with a manufacturer who needs them first, and offered to every Arksora Works customer. Each one can be switched on or off for your firm.</p>
+      </div>
+      <div class="next">
+        <div class="card reveal">
+          <span class="soon">In development</span>
+          <h3 class="disp">Shop floor</h3>
+          <p>An order calendar on the shop-floor TV, jobs by section, and a warning before an order goes late.</p>
+        </div>
+        <div class="card reveal">
+          <span class="soon">In development</span>
+          <h3 class="disp">Stores and BOM</h3>
+          <p>Bills of materials, stock by store, and shortages flagged before they stop the line. Quantities only; value stays in Tally.</p>
+        </div>
+        <div class="card reveal">
+          <span class="soon">In development</span>
+          <h3 class="disp">Production</h3>
+          <p>A production plan, batches through each section, a quality check for every machine, and vendor job work.</p>
+        </div>
+        <div class="card reveal">
+          <span class="soon">In development</span>
+          <h3 class="disp">WhatsApp and phone orders</h3>
+          <p>Orders on WhatsApp in Marathi, Hindi or English, and every phone enquiry in one inbox.</p>
+        </div>
+      </div>
+      <p class="note">No dates yet. Ask us in the demo where each one stands.</p>
     </div>
   </section>
 
@@ -333,6 +378,7 @@
               <option>Fabrication</option>
               <option>Auto parts or machined parts</option>
               <option>Moulded or plastic parts</option>
+              <option>Agricultural or farm machinery</option>
               <option>Something else</option>
             </select></div>
           <div class="f full"><label for="f-msg">Anything you'd like us to know <span>(optional)</span></label><textarea id="f-msg" name="message" placeholder="How you track orders today, what slows you down"></textarea></div>
